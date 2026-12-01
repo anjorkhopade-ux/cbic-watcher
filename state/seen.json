@@ -251,8 +251,29 @@
    "sent": true,
    "tax": "Customs",
    "title": "98/2026-Customs (NT) - Appointment of Common Adjudicating Authority in the case of M/s Actia Automotive India Pvt. Ltd (IEC: AAVCA9828N)– Consolidated Adjudication of Multiple Show Cause Notices arising from SVB Invesigation Report No. 109/2025-26 dated 12.03.2026"
+  },
+  "notifications/1010842": {
+   "first_seen": "2026-12-01T05:59:05+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "99/2026-Customs (NT) - Fixation of Tariff Value of Edible Oils, Brass Scrap, Areca Nut, Gold and Silver"
+  },
+  "notifications/1010843": {
+   "first_seen": "2026-12-01T05:59:21+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "29/2026-Customs (ADD) - Seeks to rescind Notification No. 14/2026-Customs (ADD) dated 3rd July 2026"
+  },
+  "notifications/1010844": {
+   "first_seen": "2026-12-01T05:59:38+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "30/2026-Customs (ADD) - Seeks to amend Notification No. 09/2025-Customs(ADD) dated 8th May 2025"
   }
  },
- "last_new_at": "2026-11-27T12:08:00+00:00",
+ "last_new_at": "2026-12-01T05:59:38+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
