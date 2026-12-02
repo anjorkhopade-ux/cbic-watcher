@@ -300,8 +300,22 @@
    "sent": true,
    "tax": "Customs",
    "title": "38/2026-Customs - Fish Harvested by Indian-Flagged Fishing Vessels (Beyond Territorial Waters of India) Rules, 2026"
+  },
+  "notifications/1010848": {
+   "first_seen": "2026-12-02T22:58:27+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "31/2026-Customs (ADD) - Seeks to continue anti-dumping duty on imports of 'Certain Flat Rolled Aluminium Products' originating in or exported from People's Republic of China for 5 years pursuant to Sunset Review Final Findings issued by DGTR"
+  },
+  "notifications/1010849": {
+   "first_seen": "2026-12-02T22:58:53+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "100/2026-Customs (NT) - Fish Harvested by Indian-Flagged Fishing Vessels (Beyond Territorial Waters of India) Regulations, 2026"
   }
  },
- "last_new_at": "2026-12-02T01:18:09+00:00",
+ "last_new_at": "2026-12-02T22:58:53+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
