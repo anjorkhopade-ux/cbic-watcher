@@ -49,6 +49,13 @@
    "tax": "Customs",
    "title": "51/2026 - Automation of AD Code account and Incentive Account Verification"
   },
+  "circulars/1003364": {
+   "first_seen": "2026-12-03T21:59:37+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "52/2026 - Implementation of Fish harvested by Indian-Flagged Fishing Vessels (Beyond Territorial Waters of India) Rules, 2026 and Fish harvested by Indian-Flagged Fishing Vessels (Beyond Territorial Waters of India) Regulations, 2026"
+  },
   "notifications/1009578": {
    "first_seen": "2026-11-11T08:21:00+00:00",
    "seeded": true,
@@ -314,8 +321,15 @@
    "sent": true,
    "tax": "Customs",
    "title": "100/2026-Customs (NT) - Fish Harvested by Indian-Flagged Fishing Vessels (Beyond Territorial Waters of India) Regulations, 2026"
+  },
+  "notifications/1010850": {
+   "first_seen": "2026-12-03T21:59:53+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "101/2026-Customs (N.T) - Appointment of Common Adjudication Authority for finalisation of provisionally assessed BEs of M/s Nolato Solutions India Pvt. Ltd., Bengaluru"
   }
  },
- "last_new_at": "2026-12-02T22:58:53+00:00",
+ "last_new_at": "2026-12-03T21:59:53+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
