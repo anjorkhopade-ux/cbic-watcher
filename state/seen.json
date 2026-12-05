@@ -328,8 +328,15 @@
    "sent": true,
    "tax": "Customs",
    "title": "101/2026-Customs (N.T) - Appointment of Common Adjudication Authority for finalisation of provisionally assessed BEs of M/s Nolato Solutions India Pvt. Ltd., Bengaluru"
+  },
+  "notifications/1010851": {
+   "first_seen": "2026-12-05T18:58:25+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "32/2026-Customs (ADD) - Seeks to provide for provisional assessment of imports of 'Chlorinated Polyvinyl Chloride (CPVC) Resin – whether or not further processed into compound', exported from Malaysia, Japan and Thailand, pursuant to initiation of an anti-circumvention investigation"
   }
  },
- "last_new_at": "2026-12-03T21:59:53+00:00",
+ "last_new_at": "2026-12-05T18:58:25+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
