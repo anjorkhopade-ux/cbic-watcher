@@ -56,6 +56,13 @@
    "tax": "Customs",
    "title": "52/2026 - Implementation of Fish harvested by Indian-Flagged Fishing Vessels (Beyond Territorial Waters of India) Rules, 2026 and Fish harvested by Indian-Flagged Fishing Vessels (Beyond Territorial Waters of India) Regulations, 2026"
   },
+  "circulars/1003367": {
+   "first_seen": "2026-12-10T20:30:04+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "56/2026 - Mandatory declaration of IUPAC Name and CAS Number in Bills Of Entry/ Shipping Bills for import/export of dual-use chemicals covered under the Chemical Weapons Convention Act."
+  },
   "notifications/1009578": {
    "first_seen": "2026-11-11T08:21:00+00:00",
    "seeded": true,
@@ -358,6 +365,6 @@
    "title": "106/2026-Customs (N.T) - Manufacture and Other Operations in Special Warehouse (Amendment) Regulations, 2026."
   }
  },
- "last_new_at": "2026-12-07T15:58:57+00:00",
+ "last_new_at": "2026-12-10T20:30:04+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
