@@ -63,6 +63,13 @@
    "tax": "Customs",
    "title": "56/2026 - Mandatory declaration of IUPAC Name and CAS Number in Bills Of Entry/ Shipping Bills for import/export of dual-use chemicals covered under the Chemical Weapons Convention Act."
   },
+  "circulars/1003368": {
+   "first_seen": "2026-12-11T10:32:46+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "55/2026 - Clarification regarding the relevant date for determining the eligibility and applicable rates under RoDTEP/RoSCTL schemes -reg."
+  },
   "notifications/1009578": {
    "first_seen": "2026-11-11T08:21:00+00:00",
    "seeded": true,
@@ -363,8 +370,22 @@
    "sent": true,
    "tax": "Customs",
    "title": "106/2026-Customs (N.T) - Manufacture and Other Operations in Special Warehouse (Amendment) Regulations, 2026."
+  },
+  "notifications/1010857": {
+   "first_seen": "2026-12-11T10:33:01+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "39/2026-Customs - Seeks to extend timeline for import of raw sugar under TRQ"
+  },
+  "notifications/1010858": {
+   "first_seen": "2026-12-11T10:33:17+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "33/2026-Customs (ADD) - Seeks to amend Notification No. 73/2021-Customs dated 17.12.2021 to extend the anti-dumping duty on imports of “Calcined Gypsum Powder” originating in or exported from Iran, Oman, Saudi Arabia and United Arab Emirates (UAE) till 16th June, 2027."
   }
  },
- "last_new_at": "2026-12-10T20:30:04+00:00",
+ "last_new_at": "2026-12-11T10:33:17+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
