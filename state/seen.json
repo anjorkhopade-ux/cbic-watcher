@@ -384,8 +384,15 @@
    "sent": true,
    "tax": "Customs",
    "title": "33/2026-Customs (ADD) - Seeks to amend Notification No. 73/2021-Customs dated 17.12.2021 to extend the anti-dumping duty on imports of “Calcined Gypsum Powder” originating in or exported from Iran, Oman, Saudi Arabia and United Arab Emirates (UAE) till 16th June, 2027."
+  },
+  "notifications/1010859": {
+   "first_seen": "2026-12-12T18:59:11+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "34/2026-Customs (ADD) - Seeks to continue anti-dumping duty on imports of 'Aluminium Foil' originating in or exported from People's Republic of China, Malaysia, Indonesia and Thailand for 5 years pursuant to Sunset Review Final Findings issued by DGTR"
   }
  },
- "last_new_at": "2026-12-11T10:33:17+00:00",
+ "last_new_at": "2026-12-12T18:59:11+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
