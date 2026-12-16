@@ -70,6 +70,13 @@
    "tax": "Customs",
    "title": "55/2026 - Clarification regarding the relevant date for determining the eligibility and applicable rates under RoDTEP/RoSCTL schemes -reg."
   },
+  "circulars/1003369": {
+   "first_seen": "2026-12-16T03:42:37+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "57/2026 - Clarifications relating to warehoused goods – operations under section 65 of the Customs Act, 1962 and the Manufacture and Other Operations in Warehouse Regulations, 2019, and validity of Origin Declaration under the India–UK Comprehensive Economic and Trade Agreement."
+  },
   "notifications/1009578": {
    "first_seen": "2026-11-11T08:21:00+00:00",
    "seeded": true,
@@ -391,8 +398,15 @@
    "sent": true,
    "tax": "Customs",
    "title": "34/2026-Customs (ADD) - Seeks to continue anti-dumping duty on imports of 'Aluminium Foil' originating in or exported from People's Republic of China, Malaysia, Indonesia and Thailand for 5 years pursuant to Sunset Review Final Findings issued by DGTR"
+  },
+  "notifications/1010861": {
+   "first_seen": "2026-12-16T03:42:53+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "107/2026-Customs (N.T) - Fixation of Tariff Value of Edible Oils, Brass Scrap, Areca Nut, Gold and Silver."
   }
  },
- "last_new_at": "2026-12-12T18:59:11+00:00",
+ "last_new_at": "2026-12-16T03:42:53+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
