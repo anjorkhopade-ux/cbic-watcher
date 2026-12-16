@@ -405,8 +405,15 @@
    "sent": true,
    "tax": "Customs",
    "title": "107/2026-Customs (N.T) - Fixation of Tariff Value of Edible Oils, Brass Scrap, Areca Nut, Gold and Silver."
+  },
+  "notifications/1010862": {
+   "first_seen": "2026-12-16T14:54:03+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "35/2026-Customs (ADD) - Seeks to impose anti-dumping duty on Copper Data Cables originating in or exported from China PR"
   }
  },
- "last_new_at": "2026-12-16T03:42:53+00:00",
+ "last_new_at": "2026-12-16T14:54:03+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
