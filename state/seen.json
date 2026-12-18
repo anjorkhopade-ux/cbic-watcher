@@ -412,8 +412,50 @@
    "sent": true,
    "tax": "Customs",
    "title": "35/2026-Customs (ADD) - Seeks to impose anti-dumping duty on Copper Data Cables originating in or exported from China PR"
+  },
+  "notifications/1010865": {
+   "first_seen": "2026-12-18T08:47:01+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "38/2026-Customs (ADD) - Seeks to rescind Notification No. 13/2026-Customs (ADD) dated 03.07.2026, which provided for provisional assessment of imports of “Insoluble Sulphur” originating in or exported from China PR"
+  },
+  "notifications/1010866": {
+   "first_seen": "2026-12-18T08:47:18+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "39/2026-Customs (ADD) - Seeks to amend Notification No. 13/2025-Customs (ADD) dated 06.06.2025 to enhance the anti-dumping duty on imports of “Insoluble Sulphur” originating in or exported from China PR and to provide for finalisation of provisional assessments"
+  },
+  "notifications/1010867": {
+   "first_seen": "2026-12-18T08:47:34+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "108/2026-Customs (N.T) - Appointment of Common Adjudicating Authority in the case of M/s Icotek India Pvt. Ltd (IEC: AAVCA9828N)– Consolidated Adjudication of Multiple Show Cause Notices arising from SVB Investigation Report No. 22/2025-26 dated 03.10.2026"
+  },
+  "notifications/1010868": {
+   "first_seen": "2026-12-18T08:47:51+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "40/2026-Customs - Seeks to amend notification no. 152/2009-Customs, dated 31.12.2009 in order to implement Bilateral Safeguard measure on imports of Non-Phthalate Plasticizers in the form of Dioctyl Terephthalate (DOTP) and Diethylhexyl Cyclohexane (DEHCH) from the Republic of Korea under the India-Korea Comprehensive Economic Partnership Agreement (Bilateral Safeguard Measures) Rules, 2017 on the basis of DGTR recommendation"
+  },
+  "notifications/1010869": {
+   "first_seen": "2026-12-18T08:48:09+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Central Excise",
+   "title": "61/2026-Central Excise - Seeks to amend Notification No. 06/2026-Central Excise dated 26.03.2026 to revise the Special Additional Excise Duty (SAED) rate on exports of diesel outside India"
+  },
+  "notifications/1010870": {
+   "first_seen": "2026-12-18T08:48:26+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Central Excise",
+   "title": "62/2026-Central Excise - Seeks to amend Notification No. 08/2026-Central Excise dated 26.03.2026 to revise the Special Additional Excise Duty (SAED) rate on exports of Aviation Turbine Fuel (ATF) outside India"
   }
  },
- "last_new_at": "2026-12-16T14:54:03+00:00",
+ "last_new_at": "2026-12-18T08:48:26+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
