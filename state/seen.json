@@ -454,8 +454,15 @@
    "sent": true,
    "tax": "Central Excise",
    "title": "62/2026-Central Excise - Seeks to amend Notification No. 08/2026-Central Excise dated 26.03.2026 to revise the Special Additional Excise Duty (SAED) rate on exports of Aviation Turbine Fuel (ATF) outside India"
+  },
+  "notifications/1010872": {
+   "first_seen": "2026-12-22T19:39:14+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "40/2026-Customs (ADD) - Seeks to impose anti-dumping duty on imports of \"Hydrofluorocarbon (HFC) Component R-125\" originating in or exported from China."
   }
  },
- "last_new_at": "2026-12-18T08:48:26+00:00",
+ "last_new_at": "2026-12-22T19:39:14+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
