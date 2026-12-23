@@ -461,8 +461,22 @@
    "sent": true,
    "tax": "Customs",
    "title": "40/2026-Customs (ADD) - Seeks to impose anti-dumping duty on imports of \"Hydrofluorocarbon (HFC) Component R-125\" originating in or exported from China."
+  },
+  "notifications/1010873": {
+   "first_seen": "2026-12-23T11:57:03+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "05/2026-Customs(CVD) - Seeks to amend notification No.4/2021-Customs (CVD), dated the 24.09.2021 to further extend the levy of countervailing duty on \"Aluminium Wire/Wire Rod(9-13 mm)\" originating in or exported from Malaysia, up to and inclusive of the 23rd June, 2027 of DGTR"
+  },
+  "notifications/1010874": {
+   "first_seen": "2026-12-23T11:57:18+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "41/2026-Customs (ADD) - Seeks to amend notification No. 77/2021-Customs (ADD), dated the 27th December, 2021 to further extend the levy of anti-dumping duty on imports of 'Decor Paper' originating in or exported from People's Republic of China, up to and inclusive of 26th June, 2027"
   }
  },
- "last_new_at": "2026-12-22T19:39:14+00:00",
+ "last_new_at": "2026-12-23T11:57:18+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
