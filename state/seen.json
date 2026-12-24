@@ -475,8 +475,36 @@
    "sent": true,
    "tax": "Customs",
    "title": "41/2026-Customs (ADD) - Seeks to amend notification No. 77/2021-Customs (ADD), dated the 27th December, 2021 to further extend the levy of anti-dumping duty on imports of 'Decor Paper' originating in or exported from People's Republic of China, up to and inclusive of 26th June, 2027"
+  },
+  "notifications/1010875": {
+   "first_seen": "2026-12-24T10:57:01+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "42/2026-Customs (ADD) - Seeks to impose anti-dumping duty on imports of “Mobile Covers” originating in or exported from China PR"
+  },
+  "notifications/1010876": {
+   "first_seen": "2026-12-24T10:57:16+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "43/2026-Customs (ADD) - Seeks to impose anti-dumping duty on imports of “Diisononyl Phthalate” originating in or exported from Malaysia"
+  },
+  "notifications/1010877": {
+   "first_seen": "2026-12-24T10:57:31+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "44/2026-Customs (ADD) - Seeks to impose anti-dumping duty on imports of Para-Tertiary Butyl Phenol originating in or exported from China PR and Taiwan"
+  },
+  "notifications/1010878": {
+   "first_seen": "2026-12-24T10:57:45+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "45/2026-Customs (ADD) - Seeks to impose anti-dumping duty on imports of “Printed Circuit Board Tools” originating in or exported from the People’s Republic of China"
   }
  },
- "last_new_at": "2026-12-23T11:57:18+00:00",
+ "last_new_at": "2026-12-24T10:57:45+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
