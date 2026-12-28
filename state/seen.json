@@ -503,8 +503,22 @@
    "sent": true,
    "tax": "Customs",
    "title": "45/2026-Customs (ADD) - Seeks to impose anti-dumping duty on imports of “Printed Circuit Board Tools” originating in or exported from the People’s Republic of China"
+  },
+  "notifications/1010879": {
+   "first_seen": "2026-12-28T12:55:05+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "46/2026-Customs (ADD) - Seeks to impose anti-dumping duty on imports of “Normal Butanol” or “N-Butyl Alcohol”originating in or exported from Taiwan and Saudi Arabia."
+  },
+  "notifications/1010880": {
+   "first_seen": "2026-12-28T12:55:25+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "06/2026-Customs(CVD) - Seeks to impose countervailing duty on imports of “Jute Products” originating in or exported from Bangladesh and Nepal for a period of five years, pursuant to the final findings of DGTR"
   }
  },
- "last_new_at": "2026-12-24T10:57:45+00:00",
+ "last_new_at": "2026-12-28T12:55:25+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
