@@ -77,6 +77,13 @@
    "tax": "Customs",
    "title": "57/2026 - Clarifications relating to warehoused goods – operations under section 65 of the Customs Act, 1962 and the Manufacture and Other Operations in Warehouse Regulations, 2019, and validity of Origin Declaration under the India–UK Comprehensive Economic and Trade Agreement."
   },
+  "circulars/1003370": {
+   "first_seen": "2026-12-29T13:05:01+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "58/2026 - Revision of the framework of granting Port Clearance to vessels u/s 42 of the Customs Act, 1962- Ease of doing Business, 2026"
+  },
   "notifications/1009578": {
    "first_seen": "2026-11-11T08:21:00+00:00",
    "seeded": true,
@@ -519,6 +526,6 @@
    "title": "06/2026-Customs(CVD) - Seeks to impose countervailing duty on imports of “Jute Products” originating in or exported from Bangladesh and Nepal for a period of five years, pursuant to the final findings of DGTR"
   }
  },
- "last_new_at": "2026-12-28T12:55:25+00:00",
+ "last_new_at": "2026-12-29T13:05:01+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
