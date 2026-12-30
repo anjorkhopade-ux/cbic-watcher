@@ -538,8 +538,15 @@
    "sent": true,
    "tax": "Customs",
    "title": "110/2026-Customs (N.T) - Appointment of Common Adjudicating Authority in case of Multiple Importers– Consolidated Adjudication of Multiple Show Cause Notices arising from SVB Investigations for uploading on CBIC Website"
+  },
+  "notifications/1010883": {
+   "first_seen": "2026-12-30T16:33:06+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "41/2026-Customs - Seeks to implement the sixth tranche of tariff concessions under the India–Australia Economic Cooperation and Trade Agreement (ECTA)"
   }
  },
- "last_new_at": "2026-12-30T08:42:36+00:00",
+ "last_new_at": "2026-12-30T16:33:06+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
