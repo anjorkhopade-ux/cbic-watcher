@@ -531,8 +531,15 @@
    "sent": true,
    "tax": "Customs",
    "title": "109/2026-Customs (N.T) - Appointment of Common Adjudicating Authority in case of Multiple Importers– Consolidated Adjudication of Multiple Show Cause Notices arising from SVB Investigations for uploading on CBIC Website"
+  },
+  "notifications/1010882": {
+   "first_seen": "2026-12-30T08:42:36+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "110/2026-Customs (N.T) - Appointment of Common Adjudicating Authority in case of Multiple Importers– Consolidated Adjudication of Multiple Show Cause Notices arising from SVB Investigations for uploading on CBIC Website"
   }
  },
- "last_new_at": "2026-12-29T20:46:47+00:00",
+ "last_new_at": "2026-12-30T08:42:36+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
