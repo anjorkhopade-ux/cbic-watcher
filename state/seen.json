@@ -545,8 +545,29 @@
    "sent": true,
    "tax": "Customs",
    "title": "41/2026-Customs - Seeks to implement the sixth tranche of tariff concessions under the India–Australia Economic Cooperation and Trade Agreement (ECTA)"
+  },
+  "notifications/1010887": {
+   "first_seen": "2026-12-31T10:02:46+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "45/2026-Customs - Seeks to implement the third tranche of tariff concessions under the India–EFTA Trade and Economic Partnership Agreement (TEPA) in respect of Norway"
+  },
+  "notifications/1010888": {
+   "first_seen": "2026-12-31T10:03:01+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "46/2026-Customs - Seeks to implement the third tranche of tariff concessions under the India–EFTA Trade and Economic Partnership Agreement (TEPA) in respect of Switzerland"
+  },
+  "notifications/1010889": {
+   "first_seen": "2026-12-31T10:03:15+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "47/2026-Customs - Seeks to exempt imports of “Raw Sugar” from basic customs duty under the Registration Certificate mechanism up to 31st July, 2027, subject to specified conditions"
   }
  },
- "last_new_at": "2026-12-30T16:33:06+00:00",
+ "last_new_at": "2026-12-31T10:03:15+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
