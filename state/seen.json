@@ -566,8 +566,22 @@
    "sent": true,
    "tax": "Customs",
    "title": "47/2026-Customs - Seeks to exempt imports of “Raw Sugar” from basic customs duty under the Registration Certificate mechanism up to 31st July, 2027, subject to specified conditions"
+  },
+  "notifications/1010890": {
+   "first_seen": "2027-01-01T11:51:12+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "111/2026-Customs (N.T) - Fixation of Tariff Value of Edible Oils, Brass Scrap, Areca Nut, Gold and Silver"
+  },
+  "notifications/1010891": {
+   "first_seen": "2027-01-01T11:51:32+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "48/2026-Customs - Seeks to further amend notification No. 19/2026-Customs dated 30th May 2026 to extend custom duty exemption on raw cotton."
   }
  },
- "last_new_at": "2026-12-31T10:03:15+00:00",
+ "last_new_at": "2027-01-01T11:51:32+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
