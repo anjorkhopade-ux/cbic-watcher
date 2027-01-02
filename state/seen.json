@@ -84,6 +84,13 @@
    "tax": "Customs",
    "title": "58/2026 - Revision of the framework of granting Port Clearance to vessels u/s 42 of the Customs Act, 1962- Ease of doing Business, 2026"
   },
+  "circulars/1003371": {
+   "first_seen": "2027-01-02T14:43:58+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Customs",
+   "title": "01/2027 - Reporting by MOOWR units and implementation of the Customs Warehouse Licensing Regulations, 2026"
+  },
   "notifications/1009578": {
    "first_seen": "2026-11-11T08:21:00+00:00",
    "seeded": true,
@@ -580,8 +587,15 @@
    "sent": true,
    "tax": "Customs",
    "title": "48/2026-Customs - Seeks to further amend notification No. 19/2026-Customs dated 30th May 2026 to extend custom duty exemption on raw cotton."
+  },
+  "notifications/1010892": {
+   "first_seen": "2027-01-02T14:44:13+00:00",
+   "pdf": false,
+   "sent": true,
+   "tax": "Central Excise",
+   "title": "01/2027-Central Excise - Seeks to amend Notification No. 06/2026-Central Excise dated 26.03.2026 to revise the Special Additional Excise Duty (SAED) rate on exports of diesel outside India."
   }
  },
- "last_new_at": "2027-01-01T11:51:32+00:00",
+ "last_new_at": "2027-01-02T14:44:13+00:00",
  "seeded_at": "2026-11-11T08:21:00+00:00"
 }
